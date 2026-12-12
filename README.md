@@ -94,7 +94,7 @@ MAPS_API_KEY=AIzaSyTU_CLAVE_REAL_DE_GOOGLE_CLOUD
 ---
 
 ## 8. Pasos para Generar APK y AAB
-### Generar APK instalable (pruebas / exposicion):
+### Generar APK instalable (pruebas):
 1. En Android Studio: `Build > Build Bundle(s) / APK(s) > Build APK(s)`.
 2. Al finalizar, clic en `locate` (`app/build/outputs/apk/debug/app-debug.apk`).
 
@@ -105,14 +105,3 @@ MAPS_API_KEY=AIzaSyTU_CLAVE_REAL_DE_GOOGLE_CLOUD
 4. El archivo quedara en `app/release/app-release.aab` o `app-release.apk`.
 
 ---
-
-## 9. Guia sugerida de Commits en GitHub (para evidencia grupal)
-```bash
-git init
-git add .
-git commit -m "feat(core): estructura MVVM + SOLID, Room y configuracion Gradle"
-git commit -m "feat(auth): login, registro y persistencia de sesion con Firebase Auth"
-git commit -m "feat(workouts): CRUD offline-first de entrenamientos y sincronizacion WorkManager"
-git commit -m "feat(rest): consumo API Wger y clima Open-Meteo con Retrofit y cache local"
-git commit -m "feat(media-maps): evidencia fotografica en Firebase Storage y sedes con Google Maps"
-```

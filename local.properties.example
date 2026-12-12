@@ -1,0 +1,3 @@
+# Copia este archivo como local.properties (Android Studio lo crea automaticamente con sdk.dir)
+# y agrega tu clave de Google Maps API obtenida en Google Cloud Console:
+MAPS_API_KEY=COLOCA_TU_API_KEY_DE_GOOGLE_MAPS

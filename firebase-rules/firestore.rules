@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Perfil de usuario: solo el propietario autenticado puede leer y escribir su perfil
+    match /usuarios/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Entrenamientos: solo usuarios autenticados acceden a sus propios registros
+    match /entrenamientos/{entrenamientoId} {
+      allow read: if request.auth != null
+                  && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.tituloRutina is string
+                    && request.resource.data.tituloRutina.size() > 0;
+      allow update, delete: if request.auth != null
+                            && resource.data.userId == request.auth.uid;
+    }
+
+    // Formulario de contacto de sedes: cualquier usuario autenticado puede enviar consultas
+    match /contactos/{contactoId} {
+      allow create: if request.auth != null
+                    && request.resource.data.nombres is string
+                    && request.resource.data.correo is string;
+      allow read: if request.auth != null
+                  && resource.data.userId == request.auth.uid;
+    }
+  }
+}

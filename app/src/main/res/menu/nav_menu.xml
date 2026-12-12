@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/nav_entrenamientos"
+            android:icon="@drawable/ic_workout"
+            android:title="Entrenamientos" />
+        <item
+            android:id="@+id/nav_ejercicios"
+            android:icon="@drawable/ic_api_catalog"
+            android:title="Catalogo de Ejercicios" />
+        <item
+            android:id="@+id/nav_progreso"
+            android:icon="@drawable/ic_progress"
+            android:title="Progreso Fisico" />
+        <item
+            android:id="@+id/nav_contactos"
+            android:icon="@drawable/ic_map_contact"
+            android:title="Sedes y Contacto" />
+    </group>
+
+    <item android:title="Cuenta">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Cerrar sesion" />
+        </menu>
+    </item>
+</menu>

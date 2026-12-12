@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack Gym</string>
+    <string name="nav_open">Abrir menu de navegacion</string>
+    <string name="nav_close">Cerrar menu de navegacion</string>
+    <string name="estado_online">En linea - Respaldo automatico activo</string>
+    <string name="estado_offline">Sin conexion - Guardado en el dispositivo</string>
+</resources>

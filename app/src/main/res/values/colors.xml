@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta deportiva moderna FitTrack -->
+    <color name="primary">#0F766E</color>
+    <color name="primary_dark">#0B4F4A</color>
+    <color name="primary_light">#CCFBF1</color>
+    <color name="accent_dark">#0F172A</color>
+    <color name="accent_slate">#1E293B</color>
+
+    <color name="secondary">#F97316</color>
+    <color name="secondary_light">#FFEDD5</color>
+
+    <color name="background">#F1F5F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F8FAFC</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+
+    <color name="success">#15803D</color>
+    <color name="success_light">#DCFCE7</color>
+    <color name="warning">#D97706</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="error">#DC2626</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#E2E8F0</color>
+</resources>
